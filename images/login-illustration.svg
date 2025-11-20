@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <style>
+    .st0{fill:#4361ee}.st1{fill:#fff}.st2{fill:#f1f5fe}.st3{fill:#e6effe}.st4{fill:#3a56d4}.st5{fill:#ffc107}.st6{fill:#ff6b6b}
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    .float-element {
+      animation: float 3s ease-in-out infinite;
+    }
+  </style>
+  
+  <!-- Background shapes -->
+  <circle cx="250" cy="250" r="200" fill="#f1f5fe" />
+  <circle cx="350" cy="150" r="30" fill="#e6effe" />
+  <circle cx="100" cy="350" r="20" fill="#e6effe" />
+  
+  <!-- Decorative elements -->
+  <g class="float-element">
+    <rect x="175" y="120" width="150" height="180" rx="10" fill="#fff" stroke="#4361ee" stroke-width="3"/>
+    <rect x="195" y="150" width="110" height="20" rx="5" fill="#e6effe"/>
+    <rect x="195" y="190" width="110" height="20" rx="5" fill="#e6effe"/>
+    <rect x="195" y="230" width="70" height="40" rx="5" fill="#4361ee"/>
+    <text x="210" y="258" font-family="Arial" font-size="16" fill="#fff">Login</text>
+    
+    <circle cx="250" cy="100" r="20" fill="#4361ee"/>
+    <path d="M240 105 L250 115 L260 105" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Lock icon -->
+  <g transform="translate(300, 300) scale(0.8)" class="float-element">
+    <circle cx="0" cy="0" r="40" fill="#ffc107"/>
+    <rect x="-15" y="-5" width="30" height="30" rx="5" fill="#4361ee"/>
+    <rect x="-5" y="-15" width="10" height="20" rx="2" fill="#4361ee"/>
+  </g>
+  
+  <!-- Person icon -->
+  <g transform="translate(150, 320) scale(0.7)" class="float-element">
+    <circle cx="0" cy="-15" r="25" fill="#ff6b6b"/>
+    <circle cx="0" cy="-20" r="12" fill="#fff"/>
+    <path d="M-20,15 C-20,-5 20,-5 20,15" fill="#ff6b6b"/>
+  </g>
+  
+  <!-- Dots pattern -->
+  <g fill="#4361ee" opacity="0.1">
+    <circle cx="50" cy="50" r="3"/>
+    <circle cx="80" cy="50" r="3"/>
+    <circle cx="110" cy="50" r="3"/>
+    <circle cx="50" cy="80" r="3"/>
+    <circle cx="80" cy="80" r="3"/>
+    <circle cx="110" cy="80" r="3"/>
+    <circle cx="380" cy="380" r="3"/>
+    <circle cx="410" cy="380" r="3"/>
+    <circle cx="440" cy="380" r="3"/>
+    <circle cx="380" cy="410" r="3"/>
+    <circle cx="410" cy="410" r="3"/>
+    <circle cx="440" cy="410" r="3"/>
+  </g>
+</svg> 
